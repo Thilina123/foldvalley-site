@@ -1,0 +1,29 @@
+/* Foldvalley's support and privacy pages (the App Store's support and privacy policy URLs). The press kit's colours. */
+:root { --paper: #f7f0e1; --paper2: #efe5cf; --ink: #2a262b; --muted: #6e625a; --green: #3f7a3c; --red: #c8412f; --line: #d9ccb3; --card: #fffaf0; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #1f1a17; --paper2: #2a231f; --ink: #f3ead8; --muted: #b9ab98; --green: #8dc63f; --red: #e0674f; --line: #4a3f36; --card: #2b2420; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.6 "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--green); text-underline-offset: 3px; }
+a:hover { color: var(--red); }
+.wrap { max-width: 46em; margin: 0 auto; padding: 0 20px; }
+header { background: var(--paper2); border-bottom: 1px solid var(--line); padding: 28px 0 22px; }
+header .name { font-size: 15px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green); margin: 0 0 6px; }
+header h1 { font-size: 32px; font-weight: 800; line-height: 1.2; margin: 0; }
+header p { margin: 8px 0 0; color: var(--muted); font-weight: 700; }
+nav { border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; gap: 18px; padding-top: 10px; padding-bottom: 10px; font-weight: 700; font-size: 15px; }
+nav a { color: var(--ink); text-decoration: none; }
+nav a[aria-current="page"] { color: var(--green); }
+main { padding: 10px 0 40px; }
+h2 { font-size: 22px; font-weight: 800; line-height: 1.25; margin: 30px 0 10px; }
+h2::after { content: ""; display: block; width: 44px; height: 3px; background: var(--green); border-radius: 2px; margin-top: 7px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 16px 0; }
+.card p { margin: 0; }
+ul { padding-left: 1.2em; }
+li { margin: 0 0 8px; }
+dt { font-weight: 800; margin-top: 16px; }
+dd { margin: 4px 0 0; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 18px 0 30px; }
